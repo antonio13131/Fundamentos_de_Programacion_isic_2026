@@ -1,3 +1,5 @@
+//Jesus Antonio Cardenas Preciado y Erick Daniel Lopez Tapia
+
 #include <iostream>
 #include <iomanip>
 using namespace std;
